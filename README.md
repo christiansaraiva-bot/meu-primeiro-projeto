@@ -22,6 +22,6 @@ Para contribuir com este projeto:
 4. Faça o push para a branch (`git push origin minha-melhoria`)
 5. Abra um Pull Request
 
-## Licensa
+## Licença
 
 Este projeto está sob a licença MIT.
